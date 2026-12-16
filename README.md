@@ -1,7 +1,30 @@
-## 🛠️ My Tech Stack
+# 👋 Hi, I'm Muhammad Jahanzaib
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;React.js+%7C+Next.js+Developer;MongoDB+%7C+SQL+%7C+Supabase;Building+Modern+Web+Applications" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=I'm+Muhammad+Jahanzaib;Full+Stack+Web+Developer;React.js+%7C+Next.js+Developer;MongoDB+%7C+SQL+%7C+Supabase;Building+Modern+Web+Applications" />
 </p>
+
+<h3 align="center">🚀 Full Stack Web Developer | React.js | Next.js | MongoDB</h3>
+
+<p align="center">
+  Welcome to my GitHub profile! I build modern, responsive and user-friendly web applications.
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+- 👋 Hi, I'm Muhammad Jahanzaib.
+- 💻 Full Stack Web Developer.
+- ⚛️ React.js & Next.js Developer.
+- 🗄️ MongoDB, SQL & Supabase.
+- 🤖 AI-assisted website development.
+- 🌱 Always learning new technologies.
+- 🤝 Open to collaboration and freelance opportunities.
+
+---
+
+## 🛠️ My Tech Stack
 
 ### 🎨 Frontend Development
 
@@ -19,4 +42,4 @@
 
 ### 🤖 AI Development
 
-![AI Assisted Development](https://img.shields.io/badge/AI_Assisted_Development-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
+![AI Assisted
